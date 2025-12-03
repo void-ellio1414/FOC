@@ -1,0 +1,148 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  overflow: hidden; /* Prevent scrolling */
+  color: #ffffff;
+  font-family: monospace;
+}
+h1{
+    font-size: 60px;
+    text-align: center;
+    position: absolute;
+    top: 40%;
+    left: 8%;
+}
+h4{
+    font-size: 30px;
+    position: absolute;
+    left: 0;
+    top: -50px;
+    z-index: -10000;
+    background: rgb(9, 104, 228);
+    padding: 8px;
+    border-bottom-right-radius: 20px;
+}
+body {
+  transition: opacity 0.5s ease;
+  background-image:url(tech.jpg) ;
+}
+
+body.fade-out {
+  opacity: 0;
+}
+
+/* Heading Bar */
+.heading {
+  
+  box-shadow: 10px 10px 12px #2c2c2c;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  color: white;
+  font-size: 2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1001; /* stays on top */
+}
+
+/* Navigation Bar */
+/* Navigation Bar */
+nav {
+
+  position: fixed;
+  top: 13%; /* directly under heading */
+  left: 0;
+  height: 10%;
+  width: 100%;
+  z-index: 1000;
+}
+nav ul {
+
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  gap: 60px;
+}
+nav ul li a {
+    background-color: rgb(9, 104, 228);
+  text-decoration: none;    
+  border-radius: 12px;
+  border: 2px solid white;
+  display: block;
+  padding: 15px 25px;
+  color: white;
+  font-size: 25px;
+}
+nav ul li a:hover{
+    background-color: white;
+    color: rgb(2, 111, 255);
+}
+/* Highlight the active nav link */
+nav ul li a.active {
+    background: white;
+    color: rgb(9, 104, 228);
+    box-shadow: 0 6px 20px rgba(255, 255, 255, 0.6),
+                0 6px 25px rgba(9, 104, 228, 0.4);
+    cursor: default;       /* not necessary, optional */
+    transform: translateY(-3px) scale(1.08); /* same hover effect as others */
+}
+
+/* Shuffle Text */
+.shuffle-text {
+  position: absolute;
+  top: 5%; /* below nav */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3.8em;
+  margin: 0;
+  text-align: center;
+  z-index: 1;
+  font-weight: bold;
+  font-family: monospace;
+  text-shadow: 4px 5px 12px #2c2c2c;
+  width: 100%;
+  padding-top: 2%;
+  height: 20%;
+}
+/* Paragraph */
+
+/* Footer */
+footer {
+  position: fixed;
+  background-color: rgb(9, 104, 228);
+  bottom: 0;
+  height: 20px;
+  left: 0;
+  width: 100%;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  z-index: 1000;
+}
+
+footer a {
+  text-decoration: none;
+  color: white;
+  padding: 0.2%;
+}
+
+footer a:hover {
+  background-color: rgb(6, 93, 206);
+  transform: scale(0.9);
+  border-radius: 12px;
+  border: 4px solid white;
+  text-shadow: 0 0 5px rgb(126, 126, 126), 0 0 10px rgb(85, 85, 85),
+    0 0 15px rgb(0, 0, 0);
+  box-shadow: 0 0 10px rgb(143, 143, 143), 0 0 20px rgb(202, 199, 200),
+    0 0 30px rgb(180, 179, 176);
+  transition: 0.3s ease;
+}

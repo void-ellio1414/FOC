@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<title>Flip Flop Gate</title>
+<link rel="stylesheet" type="text/css" href="flip.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+<head>
+<body>
+<div class="home">
+    <a href="project.html">Back</a>
+</div>
+
+<h1>FLIP-FLOP Gate</h1>
+<h2 style="font-family:jokerman; text-align:center;">Flip-flop Circuits</h2>
+
+    <div class="explain">
+    <p>A flip flop is a small circuit that can hold either a 0 or a 1 and keep that value until something tells it to change. When both of its inputs are 0 the output stays the same. A quick 1 on the top input makes the output switch to 1. A quick 1 on the 
+        bottom input makes the output switch to 0. It only changes when one of the inputs gives it a short signal.</p>
+    </div>
+
+
+<div class="all">
+    <div class="inputa">
+        <h3>Input A</h3>
+    <p>
+       <button onclick="document.getElementById('myImage').src='flipfloponoffon.png'">On</button> 
+       <button onclick="document.getElementById('myImage').src='flipflopoffoffon.png'">Off</button>
+    </p>	
+    </div>
+  
+    
+    <div class="inputb">
+        <h3>Input B</h3>
+    <p>	
+       <button onclick="document.getElementById('myImage').src='flipflopoffonoff.png'">On</button> 
+       <button onclick="document.getElementById('myImage').src='flipflopoffoffoff.png'">Off</button> 	
+    </p>
+   </div>
+</div>
+	  
+
+	  
+	<div class="pic">
+        <p><img id="myImage" src="flipflopoffoffoff.png" style="width:400px"></p>
+    </div>
+
+	<script src="flip.js"></script>
+</body>
+</html>

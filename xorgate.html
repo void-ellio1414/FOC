@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XOR Gate</title>
+    <link rel="stylesheet" href="xorgate.css">
+</head>
+<body>
+    <div class="home">
+        <a href="project.html">Back</a>
+    </div>
+
+    <h1>XOR Gate</h1>
+    <div class="explain">
+        <p>The operation XOR is another Boolean operation. XOR produces an output of 1 (true) when one of its inputs is 1 (true) and the other is 0 (false). For example, a statement of the form P XOR Q means “either
+             P or Q but not both.” (In short, the XOR operation produces an output of 1 when its inputs are different.)</p>
+    </div>
+    
+
+    <div class="xor">
+    <button onclick="document.getElementById('myImage').src='xorgateoffoff.jpg'">Off XOR Off</button>
+	<button onclick="document.getElementById('myImage').src='xorgateonon.jpg'">On XOR On</button>	
+
+	<center> <img id="myImage" src="xorgateoffoff.jpg" style="width:400px"> </center>
+	
+	<button onclick="document.getElementById('myImage').src='xorgateoffon.jpg'">Off XOR On</button> 
+	<button onclick="document.getElementById('myImage').src='xorgateonoff.jpg'">On XOR Off</button> 
+    </div>
+
+    <script src="xor.js"></script>
+</body>
+</html>
